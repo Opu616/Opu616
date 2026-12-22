@@ -4,17 +4,17 @@
 
 # Hi, I'm Jobaer 👋
 
-### `Computer Science Student` · `Aspiring Software Developer`
+### CSE Student at United International University, Bangladesh
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Building+projects+and+learning;Exploring+software+development;Turning+ideas+into+code" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Learning+by+building;Exploring+software+development;Turning+ideas+into+working+projects" alt="Typing introduction" />
 </p>
 
 <p>
   <a href="https://github.com/Opu616">
-    <img src="https://img.shields.io/badge/GitHub-Opu616-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Opu616-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Bangladesh-006A4E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-Bangladesh-006A4E?style=for-the-badge" alt="Bangladesh" />
 </p>
 
 </div>
@@ -23,61 +23,60 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student at **United International University (UIU), Bangladesh**.
+I'm a Computer Science and Engineering student at **United International University (UIU)** in Dhaka, Bangladesh.
 
-I'm interested in software development, programming, and building practical applications.
+I enjoy learning how software works, solving programming problems, and turning ideas into practical projects. I'm currently exploring different areas of software development while strengthening my programming fundamentals.
 
-- 🎓 Studying Computer Science & Engineering.
-- 💻 Working with C and Java.
-- 🌐 Developing web applications using PHP and MySQL.
-- 🧠 Improving problem-solving and programming skills.
-- 🚀 Exploring different areas of software engineering.
-- 🤝 Interested in open-source collaboration.
+- 🎓 Studying Computer Science and Engineering at UIU.
+- 💻 Practising C and Java.
+- 🌐 Exploring web development with HTML, CSS, JavaScript, PHP, and MySQL.
+- 🧩 Improving my problem-solving and database skills.
+- 🚀 Building projects to learn through hands-on experience.
+- 🤝 Open to learning from and collaborating with other developers.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,java,php,mysql,html,css,js,git,github,vscode&perline=5" />
+<img src="https://skillicons.dev/icons?i=c,java,html,css,js,php,mysql,git,github,vscode&perline=5" alt="Technologies and tools" />
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📌 What I'm Working On
+
+- Developing practical web and programming projects.
+- Strengthening my understanding of data structures and problem-solving.
+- Learning better development workflows with Git and GitHub.
+- Exploring different software engineering paths.
+
+---
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Opu616&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Opu616&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Opu616&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Opu616&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<br/>
+<br />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Opu616&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Opu616&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 🎯 Current Goals
-
-- Build meaningful real-world projects.
-- Improve my software development skills.
-- Learn new programming technologies.
-- Contribute to open-source projects.
-- Prepare for software development internships.
-
----
-
-## 🤝 Let's Connect
+## 🤝 Connect
 
 <div align="center">
 
 <a href="https://github.com/Opu616">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
 </a>
 
 </div>
@@ -86,8 +85,8 @@ I'm interested in software development, programming, and building practical appl
 
 <div align="center">
 
-### 💡 Learn. Build. Improve. Repeat.
+### Learn. Build. Improve. Repeat.
 
-*Thanks for visiting my profile!*
+*Thanks for stopping by!*
 
 </div>
