@@ -1,20 +1,21 @@
-<!-- ================= HEADER ================= -->
+<!-- Profile README for Opu616 -->
 
 <div align="center">
 
-# Hi, I'm Jobaer 👋
+# Hi, I'm Ahamed Jobaer Opu 👋
 
-### CSE Student at United International University, Bangladesh
+### Aspiring Full-Stack Web Developer | CSE Student at United International University
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Learning+by+building;Exploring+software+development;Turning+ideas+into+working+projects" alt="Typing introduction" />
-</p>
+Building practical web applications and continuously improving through hands-on projects.
 
 <p>
   <a href="https://github.com/Opu616">
     <img src="https://img.shields.io/badge/GitHub-Opu616-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Bangladesh-006A4E?style=for-the-badge" alt="Bangladesh" />
+  <a href="https://www.linkedin.com/in/jobaer616/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-006A4E?style=for-the-badge" alt="Dhaka, Bangladesh" />
 </p>
 
 </div>
@@ -23,35 +24,53 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student at **United International University (UIU)** in Dhaka, Bangladesh.
+I'm a Computer Science and Engineering student at **United International University (UIU)** in Dhaka, Bangladesh, focused on growing as a **Full-Stack Web Developer**.
 
-I enjoy learning how software works, solving programming problems, and turning ideas into practical projects. I'm currently exploring different areas of software development while strengthening my programming fundamentals.
+I enjoy turning ideas into useful web applications, learning how frontend and backend systems work together, and solving problems through code.
 
 - 🎓 Studying Computer Science and Engineering at UIU.
-- 💻 Practising C and Java.
-- 🌐 Exploring web development with HTML, CSS, JavaScript, PHP, and MySQL.
-- 🧩 Improving my problem-solving and database skills.
-- 🚀 Building projects to learn through hands-on experience.
-- 🤝 Open to learning from and collaborating with other developers.
+- 🌐 Working with HTML, CSS, JavaScript, PHP, and MySQL.
+- 💻 Practising programming with C and Java.
+- 🗄️ Interested in database design and web application development.
+- 🚀 Learning by building academic and personal projects.
+- 🤝 Open to connecting with developers and exploring internship opportunities.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,java,html,css,js,php,mysql,git,github,vscode&perline=5" alt="Technologies and tools" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,c,java,git,github,vscode&perline=5" alt="HTML, CSS, JavaScript, PHP, MySQL, C, Java, Git, GitHub and VS Code" />
 
 </div>
 
 ---
 
-## 📌 What I'm Working On
+## 🚀 Featured Projects
 
-- Developing practical web and programming projects.
-- Strengthening my understanding of data structures and problem-solving.
-- Learning better development workflows with Git and GitHub.
-- Exploring different software engineering paths.
+### Student Result Management System
+
+A web-based application for managing student records and academic results.
+
+- Student and teacher management.
+- Student ID-based login.
+- Midterm and final result management.
+- GPA and CGPA calculation and visual performance charts.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+
+[View Repository](https://github.com/Opu616/Student-Result-Management-System)
+
+---
+
+## 📌 Currently Learning
+
+- Building responsive and user-friendly web interfaces.
+- Developing backend functionality with PHP.
+- Designing and managing relational databases with MySQL.
+- Using Git and GitHub in development workflows.
+- Strengthening programming fundamentals and problem-solving.
 
 ---
 
@@ -71,22 +90,13 @@ I enjoy learning how software works, solving programming problems, and turning i
 
 ---
 
-## 🤝 Connect
+## 🤝 Let's Connect
 
-<div align="center">
-
-<a href="https://github.com/Opu616">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
-</a>
-
-</div>
-
----
+- 💼 LinkedIn: [Ahamed Jobaer Opu](https://www.linkedin.com/in/jobaer616/)
+- 💻 GitHub: [@Opu616](https://github.com/Opu616)
 
 <div align="center">
 
 ### Learn. Build. Improve. Repeat.
-
-*Thanks for stopping by!*
 
 </div>
